@@ -11,5 +11,5 @@ if allowing connection from a remote ESP, become an access point (server):
 2. Receive Transmission - wait for hello packet from station  
 3. Transmit Response - transmit a response packet to station to confirm reception of hello  
 
-After this handshake has been completed once, the two ESPs should reverse roles for one another. Client become the server and the server becomes the client and steps 2-3 should be repeated.
+After this handshake has been completed once, the two ESPs should reverse roles for one another. Client becomes the server and the server becomes the client and steps 2-3 should be repeated.
 
