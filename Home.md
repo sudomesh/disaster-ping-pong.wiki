@@ -4,10 +4,12 @@ This is a reference for a meshing protocol being designed specifically for the E
 1. Scanning - scan for any other ESP* ssids in range and connect or allow connection, which ever happens first (or add random wait to avoid race conditions)
 
 if connecting to remote ESP, become a station (client):  
+
 2. Transmit - transmit a hello UDP packet to access point with current routing table  
 3. Receive Response - wait for response from access point  
 
 if allowing connection from a remote ESP, become an access point (server):  
+
 2. Receive Transmission - wait for hello packet from station  
 3. Transmit Response - transmit a response packet to station to confirm reception of hello  
 
